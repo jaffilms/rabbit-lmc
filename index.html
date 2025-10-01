@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Молочный Кролик - Коллектор LMC</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="game-header">
+            <h1>🥛 Молочный Кролик 🐰</h1>
+            <div class="stats">
+                <div class="score">
+                    <span>Очки: </span>
+                    <span id="score">0</span>
+                </div>
+                <div class="lives">
+                    <span>Жизни: </span>
+                    <div id="lives-display"></div>
+                </div>
+            </div>
+        </header>
+
+        <div class="game-container">
+            <div id="start-screen" class="screen">
+                <h2>🥛 Добро пожаловать в Молочный Мир! 🥛</h2>
+                <p>Помогите кролику собрать все сливочные монеты LMC!</p>
+                <p>Насладитесь вкусом победы в мире молочных продуктов!</p>
+                <p><strong>Управление:</strong> стрелки клавиатуры</p>
+                <button class="btn btn--primary" id="start-btn">🎮 Начать молочное приключение</button>
+            </div>
+
+            <div id="game-screen" class="screen hidden">
+                <canvas id="game-canvas" width="800" height="600"></canvas>
+            </div>
+
+            <div id="game-over-screen" class="screen hidden">
+                <h2 id="game-over-title">Игра окончена</h2>
+                <p id="game-over-message"></p>
+                <p id="final-score"></p>
+                <button class="btn btn--primary" id="restart-btn">🔄 Собрать монеты снова</button>
+            </div>
+        </div>
+
+        <div class="instructions">
+            <h3>🥛 Инструкции для Молочного Приключения:</h3>
+            <ul>
+                <li>Используйте стрелки для управления молочным кроликом</li>
+                <li>Собирайте сливочные монеты LMC для получения очков</li>
+                <li>Избегайте злых людей в красном цвете</li>
+                <li>У вас есть 3 молочные жизни</li>
+                <li>Соберите все монеты LMC для сладкой победы!</li>
+                <li>Каждая монета LMC = 10 очков молочной свежести</li>
+            </ul>
+            <div class="milk-info">
+                <p><em>"Наслаждайтесь натуральным вкусом наших молочных продуктов!"</em></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
